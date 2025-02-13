@@ -51,9 +51,46 @@ For subsequent pushes:
 ```bash
 git push origin main
 ```
+Here are the basic Git commands you need to know:  
 
-💡 If your default branch is **"master"** instead of **"main"**, replace `"main"` with `"master"` in the command.
+### **1. Setup & Initialization**  
+```bash
+git init  # Initialize a new Git repository  
+git clone <repo_url>  # Clone an existing repository  
+```
 
-### **Step 6: Verify on GitHub**
-Go to your repository on GitHub and check if your files are there.
+### **2. Staging & Committing**  
+```bash
+git add .  # Add all changes to staging  
+git commit -m "Commit message"  # Commit changes  
+```
 
+### **3. Branching**  
+```bash
+git branch  # List all branches  
+git branch <branch_name>  # Create a new branch  
+git checkout <branch_name>  # Switch to a branch  
+git checkout -b <branch_name>  # Create and switch to a new branch  
+```
+
+### **4. Pushing & Pulling (Remote Repos)**  
+```bash
+git remote add origin <repo_url>  # Link to remote repo  
+git push -u origin main  # Push changes to remote (first time)  
+git push origin main  # Push changes  
+git pull origin main  # Pull latest changes  
+```
+
+### **5. Checking Status & Logs**  
+```bash
+git status  # Show current status  
+git log  # View commit history  
+```
+
+### **6. Undoing Changes**  
+```bash
+git reset --hard HEAD~1  # Undo last commit (DANGER: Deletes changes)  
+git checkout -- <file>  # Discard changes in a file  
+```
+
+These are the most essential Git commands to get started! 🚀
